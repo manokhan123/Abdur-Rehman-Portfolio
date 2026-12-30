@@ -68,3 +68,12 @@
 ::view-transition-old(theme-switch) { display: none }
 ::view-transition-new(theme-switch) { animation: none }
 .theme-anim body, .theme-anim body *:not(.theme-toggle, .theme-toggle *) { transition: background-color .7s ease-in-out, color .7s ease-in-out, border-color .7s ease-in-out, box-shadow .7s ease-in-out !important }
+
+
+/* Voice tour button in the navbar */
+.audio-btn { width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: var(--navy); color: #fff; font-size: 14px; cursor: pointer }
+.nav-wrap .audio-btn { margin-left: 10px }
+.nav-wrap .audio-btn + .theme-toggle { margin-left: -14px }
+[data-theme="dark"] .audio-btn { background: #1c3252 }
+@media(max-width:760px) { .audio-btn { order: 2 } }
+@media(max-width:420px) { .nav-wrap .audio-btn { margin-left: auto } .nav-wrap .audio-btn + .theme-toggle { margin-left: -14px } }
